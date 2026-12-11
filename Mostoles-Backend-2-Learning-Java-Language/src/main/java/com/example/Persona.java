@@ -14,6 +14,11 @@ public class Persona extends Object {
 	 * vamos crear a partir de esta plantilla
 	 */
 
+	/* El modificador de acceso de los siguientes campos, variables miembros de la clase,
+	 * propiedades o atributos es: Privado del Paquete, que quiere decir, que en el mismo 
+	 * paquete son accesibles, se pueden leer y modificar, pero no en otro paquete. 
+	 * A los efectos del mismo paquete es como si fueran publicas, las propiedades. */
+	
 	String nombre;
 	String primerApellido;
 	String segundoApellido;
