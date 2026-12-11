@@ -1,5 +1,3 @@
-import java.math.BigDecimal;
-
 void main() {
 	
 	/**
@@ -33,4 +31,37 @@ void main() {
 	IO.println("Nombre del objeto persona1: " + persona1.nombre);
 	
 	Persona persona2 = new Persona("Vivian", 1.65);
+	Persona persona3 = new Persona("Vivian", 1.65);
+	
+	if (persona2 == persona3) 
+		IO.println("Las referencias apuntan a la misma zona de memoria");
+	else 
+		IO.println("Las referencias apuntan a zonas diferentes en la memoria");
+	
+	/* Quiero imprimir en la consola las propiedades del objeto que se le ha 
+	 * asignado a la variable de referencia persona3 */
+	IO.println("Imprimiendo persona3");
+	IO.println(persona3.toString());
+	
+	// Comparar persona2 y persona3, es decir, el contenido para ver si son iguales 
+	
+	if (persona2.equals(persona3))
+		IO.println("El mismo contendido");
+	else 
+		IO.println("No tienen el mismo contenido");
+	
+	
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
